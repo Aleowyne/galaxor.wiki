@@ -1,1 +1,0 @@
-Ce wiki fournit de la documentation sur l'API Galaxor.
