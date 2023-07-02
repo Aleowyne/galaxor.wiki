@@ -1,1 +1,1 @@
-Welcome to the galaxor wiki!
+Ce wiki fournit de la documentation sur l'API Galaxor.
