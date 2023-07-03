@@ -37,15 +37,15 @@ N/A
 <br/>
 
 ## Réponses
-**Code 200**
-### Paramètres de réponse
+### Code 200
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | id | number | Identifiant de l'utilisateur |
 | name | string | Nom de l'utilisateur |
 | mail_address | string | Adresse mail de l'utilisateur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "id": "23",
@@ -56,13 +56,13 @@ N/A
 
 <br/>
 
-**Code 422**
-### Paramètres de réponse
+### Code 422
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Contenu de la requête non valide"
@@ -71,13 +71,13 @@ N/A
 
 <br/>
 
-**Code 500**
-### Paramètres de réponse
+### Code 500
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Inscription a échoué"
@@ -124,15 +124,15 @@ N/A
 <br/>
 
 ## Réponses
-**Code 200**
-### Paramètres de réponse
+### Code 200
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | id | number | Identifiant de l'utilisateur |
 | name | string | Nom de l'utilisateur |
 | mail_address | string | Adresse mail de l'utilisateur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "id": "23",
@@ -143,13 +143,13 @@ N/A
 
 <br/>
 
-**Code 404**
-### Paramètres de réponse
+### Code 404
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Connexion a échoué"
@@ -158,13 +158,13 @@ N/A
 
 <br/>
 
-**Code 422**
-### Paramètres de réponse
+### Code 422
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Contenu de la requête non valide"
@@ -173,13 +173,13 @@ N/A
 
 <br/>
 
-**Code 500**
-### Paramètres de réponse
+### Code 500
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Erreur interne du serveur"
@@ -213,8 +213,8 @@ N/A
 <br/>
 
 ## Réponses
-**Code 204**
-### Paramètres de réponse
+### Code 204
+#### Paramètres de réponse
 N/A
 
 <br/>
@@ -244,15 +244,15 @@ N/A
 <br/>
 
 ## Réponses
-**Code 200**
-### Paramètres de réponse
+### Code 200
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | users.id | number | Identifiant de l'utilisateur |
 | users.name | string | Nom de l'utilisateur |
 | users.mail_address | string | Adresse mail de l'utilisateur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "users" : [
@@ -272,13 +272,13 @@ N/A
 
 <br/>
 
-**Code 500**
-### Paramètres de réponse
+### Code 500
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Erreur interne du serveur"
@@ -315,15 +315,15 @@ N/A
 <br/>
 
 ## Réponses
-**Code 200**
-### Paramètres de réponse
+### Code 200
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | id | number | Identifiant de l'utilisateur |
 | name | string | Nom de l'utilisateur |
 | mail_address | string | Adresse mail de l'utilisateur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "id": "23",
@@ -334,13 +334,13 @@ N/A
 
 <br/>
 
-**Code 404**
-### Paramètres de réponse
+### Code 404
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Utilisateur non trouvé"
@@ -349,13 +349,13 @@ N/A
 
 <br/>
 
-**Code 500**
-### Paramètres de réponse
+### Code 500
+#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | error | string | Message d'erreur |
 
-### _Exemple de réponse_
+#### _Exemple de réponse_
 ```json
 {
   "error": "Erreur interne du serveur"
