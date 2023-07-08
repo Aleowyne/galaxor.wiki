@@ -1,17 +1,11 @@
 # Récupération d'une galaxie
 Récupère les informations d'une galaxie avec ses systèmes solaires et planètes.
 
-<br/>
-
 ## Authentification
 N/A
 
-<br/>
-
 ## URL
 `GET /api/galaxies/:galaxy_id`
-
-<br/>
 
 ## Requête
 ### Paramètres d'URL
@@ -22,11 +16,9 @@ N/A
 ### Body
 N/A
 
-<br/>
+## Réponse
+Si tout se passe bien, une réponse est envoyée avec le code 200.
 
-## Réponses
-### Code 200
-#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | id | number | Identifiant de la galaxie |
@@ -38,7 +30,7 @@ N/A
 | solar_systems.planets.position | number | Position de la planète |
 | solar_systems.planets.user_id | number | Identifiant du propriétaire de la planète |
 
-#### _Exemple de réponse_
+_Exemple :_
 ```json
 {
   "id": 6,
@@ -65,32 +57,8 @@ N/A
 }
 ```
 
-<br/>
-
-### Code 404
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Galaxie non trouvée"
-}
-```
-
-<br/>
-
-### Code 500
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Erreur interne du serveur"
-}
-```
+## Liste des erreurs
+| Code | Message |
+| --- | --- |
+| 404 | Galaxie non trouvée |
+| 500 | Erreur interne du serveur |
