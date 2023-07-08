@@ -1,17 +1,11 @@
 # Récupération d'un système solaire
 Récupère les informations d'un système solaire avec ses planètes.
 
-<br/>
-
 ## Authentification
 N/A
 
-<br/>
-
 ## URL
 `GET /api/solarsystems/:solar_system_id`
-
-<br/>
 
 ## Requête
 ### Paramètres d'URL
@@ -22,11 +16,9 @@ N/A
 ### Body
 N/A
 
-<br/>
+## Réponse
+Si tout se passe bien, une réponse est envoyée avec le code 200.
 
-## Réponses
-### Code 200
-#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | id | number | Identifiant du système solaire |
@@ -36,7 +28,7 @@ N/A
 | planets.position | number | Position de la planète |
 | planets.user_id | number | Identifiant du propriétaire de la planète |
 
-#### _Exemple de réponse_
+_Exemple :_
 ```json
 {
   "id": 51,
@@ -57,32 +49,8 @@ N/A
 }
 ```
 
-<br/>
-
-### Code 404
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Système solaire non trouvé"
-}
-```
-
-<br/>
-
-### Code 500
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Erreur interne du serveur"
-}
-```
+## Liste des erreurs
+| Code | Message |
+| --- | --- |
+| 404 | Système solaire non trouvé |
+| 500 | Erreur interne du serveur |
