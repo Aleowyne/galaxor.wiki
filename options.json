@@ -15,7 +15,7 @@
       "Planètes.md"
     ]
   },
-  "separator": "_",
+  "separator": "#",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
