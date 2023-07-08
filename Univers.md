@@ -1,17 +1,11 @@
 # Création d'un univers
 Crée un univers avec ses galaxies, systèmes solaires et planètes.
 
-<br/>
-
 ## Authentification
 N/A
 
-<br/>
-
 ## URL
 `POST /api/universes`
-
-<br/>
 
 ## Requête
 ### Paramètres d'URL
@@ -20,11 +14,9 @@ N/A
 ### Body
 N/A
 
-<br/>
+## Réponse
+Si tout se passe bien, une réponse est envoyée avec le code 200.
 
-## Réponses
-### Code 200
-#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | id | number | Identifiant de l'univers |
@@ -38,7 +30,7 @@ N/A
 | galaxies.solar_systems.planets.position | number | Position de la planète |
 | galaxies.solar_systems.planets.user_id | number | Identifiant du propriétaire de la planète |
 
-#### _Exemple de réponse_
+_Exemple :_
 ```json
 {
   "id": 2,
@@ -71,38 +63,22 @@ N/A
 }
 ```
 
-<br/>
-
-### Code 500
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Création de l'univers a échoué"
-}
-```
+## Liste des erreurs
+| Code | Message |
+| --- | --- |
+| 500 | Création de l'univers a échoué |
+| 500 | Erreur interne du serveur |
 
 <br/>
-
 
 # Récupération d'une liste d'univers
 Récupère les informations de tous les univers avec leurs galaxies, systèmes solaires et planètes.
 
-<br/>
-
 ## Authentification
 N/A
 
-<br/>
-
 ## URL
 `GET /api/universes`
-
-<br/>
 
 ## Requête
 ### Paramètres d'URL
@@ -111,11 +87,9 @@ N/A
 ### Body
 N/A
 
-<br/>
+## Réponse
+Si tout se passe bien, une réponse est envoyée avec le code 200.
 
-## Réponses
-### Code 200
-#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | universes.id | number | Identifiant de l'univers |
@@ -129,7 +103,7 @@ N/A
 | universes.galaxies.solar_systems.planets.position | number | Position de la planète |
 | universes.galaxies.solar_systems.planets.user_id | number | Identifiant du propriétaire de la planète |
 
-#### _Exemple de réponse_
+_Exemple :_
 ```json
 {
   "universes": [
@@ -166,38 +140,21 @@ N/A
 }
 ```
 
-<br/>
-
-### Code 500
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Erreur interne du serveur"
-}
-```
+## Liste des erreurs
+| Code | Message |
+| --- | --- |
+| 500 | Erreur interne du serveur |
 
 <br/>
-
 
 # Récupération d'un univers
 Récupère les informations d'un univers avec ses galaxies, systèmes solaires et planètes.
 
-<br/>
-
 ## Authentification
 N/A
 
-<br/>
-
 ## URL
 `GET /api/universes/:universe_id`
-
-<br/>
 
 ## Requête
 ### Paramètres d'URL
@@ -208,11 +165,9 @@ N/A
 ### Body
 N/A
 
-<br/>
+## Réponse
+Si tout se passe bien, une réponse est envoyée avec le code 200.
 
-## Réponses
-### Code 200
-#### Paramètres de réponse
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | id | number | Identifiant de l'univers |
@@ -226,7 +181,7 @@ N/A
 | galaxies.solar_systems.planets.position | number | Position de la planète |
 | galaxies.solar_systems.planets.user_id | number | Identifiant du propriétaire de la planète |
 
-#### _Exemple de réponse_
+_Exemple :_
 ```json
 {
   "id": 2,
@@ -259,32 +214,8 @@ N/A
 }
 ```
 
-<br/>
-
-### Code 404
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Univers non trouvé"
-}
-```
-
-<br/>
-
-### Code 500
-#### Paramètres de réponse
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| error | string | Message d'erreur |
-
-#### _Exemple de réponse_
-```json
-{
-  "error": "Erreur interne du serveur"
-}
-```
+## Liste des erreurs
+| Code | Message |
+| --- | --- |
+| 404 | Univers non trouvé |
+| 500 | Erreur interne du serveur |
