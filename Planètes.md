@@ -23,6 +23,7 @@ Si tout se passe bien, une réponse est envoyée avec le code 200.
 | planets.name | string | Nom de la planète |
 | planets.position | number | Position de la planète |
 | planets.user_id | number | Identifiant du propriétaire de la planète |
+| planets.username | string | Nom du propriétaire de la planète |
 
 _Exemple :_
 ```json
@@ -32,12 +33,14 @@ _Exemple :_
       "id": 341,
       "name": "Xarax",
       "position": 8,
-      "user_id": 0
+      "user_id": 10,
+      "username": "Mister"
     }, {
       "id": 342,
       "name": "Bignis",
       "position": 8,
-      "user_id": 0
+      "user_id": 0,
+      "username": ""
     }
   ]
 }
@@ -77,6 +80,7 @@ Si tout se passe bien, une réponse est envoyée avec le code 200.
 | name | string | Nom de la planète |
 | position | number | Position de la planète |
 | user_id | number | Identifiant du propriétaire de la planète |
+| username | string | Nom du propriétaire de la planète |
 
 _Exemple :_
 ```json
@@ -84,7 +88,8 @@ _Exemple :_
   "id": 341,
   "name": "Xarax",
   "position": 8,
-  "user_id": 0
+  "user_id": 10,
+  "username": "Mister"
 }
 ```
 
