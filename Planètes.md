@@ -566,26 +566,26 @@ Si tout se passe bien, une réponse est envoyée avec le code 200.
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| reasearches.item_id | string | Identifiant de la recherche |
-| reasearches.name | string | Nom de la recherche |
-| reasearches.level | number | Niveau de la recherche |
-| reasearches.build_time | number | Durée de l'upgrade de la recherche en secondes |
-| reasearches.attack_point | number | Points d'attaque de la recherche |
-| reasearches.defense_point | number | Points de défense de la recherche |
-| reasearches.freight_capacity | number | Capacité de transport de ressources |
-| reasearches.upgrade_in_progress | boolean | Upgrade de la recherche en cours |
-| reasearches.end_time_upgrade | date | Date/heure de fin de l'upgrade de la recherche |
-| reasearches.costs.resource_id | number | Identifiant de la ressource intervenant dans l'upgrade |
-| reasearches.costs.resource_name | string | Nom de la ressource |
-| reasearches.costs.quantity | number | Nombre de ressources |
-| reasearches.prerequisites.required_item_id | number | Identifiant de l'item identifié comme pré-requis de l'upgrade |
-| reasearches.prerequisites.required_item_name | string | Nom de l'item pré-requis |
-| reasearches.prerequisites.level | number | Niveau de l'item pré-requis |
+| researches.item_id | string | Identifiant de la recherche |
+| researches.name | string | Nom de la recherche |
+| researches.level | number | Niveau de la recherche |
+| researches.build_time | number | Durée de l'upgrade de la recherche en secondes |
+| researches.attack_point | number | Points d'attaque de la recherche |
+| researches.defense_point | number | Points de défense de la recherche |
+| researches.freight_capacity | number | Capacité de transport de ressources |
+| researches.upgrade_in_progress | boolean | Upgrade de la recherche en cours |
+| researches.end_time_upgrade | date | Date/heure de fin de l'upgrade de la recherche |
+| researches.costs.resource_id | number | Identifiant de la ressource intervenant dans l'upgrade |
+| researches.costs.resource_name | string | Nom de la ressource |
+| researches.costs.quantity | number | Nombre de ressources |
+| researches.prerequisites.required_item_id | number | Identifiant de l'item identifié comme pré-requis de l'upgrade |
+| researches.prerequisites.required_item_name | string | Nom de l'item pré-requis |
+| researches.prerequisites.level | number | Niveau de l'item pré-requis |
 
 _Exemple :_
 ```json
 {
-  "reasearches": [{
+  "researches": [{
     "item_id": "TECH_ARME",
     "name": "Technologie Armement",
     "level": 0,
@@ -1195,7 +1195,7 @@ N/A
 ### Body
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| defense_planet | string | Identifiant de la planète attaquée |
+| defense_planet | number | Identifiant de la planète attaquée |
 | attack_units | number[] | Liste des identifiants des unités attaquantes |
 
 _Exemple :_
